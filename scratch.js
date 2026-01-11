@@ -15,7 +15,7 @@ const revealThreshold = 0.6;
 
 // ---------- LOAD RANDOM IMAGE ----------
 function loadRandomImage() {
-  let max = mode === "sex" ? 20 : 21;
+  let max = mode === "sex" ? 30 : 21;
   let random = Math.floor(Math.random() * max) + 1;
 
   img.style.display = "none";
